@@ -44,8 +44,8 @@ Answer:
 
 Tokens used -> input: 85, output: 120, total: 205
 
-Temperature 0.0: Annapurna Kirana
-Temperature 1.0: Godavari Fresh Mart
+Temperature 0.0: Check policy details against the source dataset.
+Temperature 1.0: Verify every policy fact with the supplied catalog before answering.
 ```
 *(Your exact answers will differ.)*
 

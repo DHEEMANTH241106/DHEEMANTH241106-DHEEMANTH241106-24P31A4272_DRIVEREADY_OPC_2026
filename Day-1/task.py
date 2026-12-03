@@ -37,8 +37,8 @@ print("\nTokens used ->",
       f"output: {usage.get('output_tokens')},",
       f"total: {usage.get('total_tokens')}")
 
-# 5. Same question at two temperatures, to see how it changes the answer
-prompt = "Suggest a catchy name for a kirana (grocery) store in Andhra Pradesh. Reply with only the name."
+# 5. Same educational question at two temperatures, to see how wording can change
+prompt = "Explain why policy information should be checked against the source dataset. Reply in one sentence."
 for temp in (0.0, 1.0):
     answer = ChatGroq(model=MODEL, temperature=temp).invoke(prompt).content.strip()
     print(f"\nTemperature {temp}: {answer}")
